@@ -5,4 +5,5 @@
 リモートリポジトリのテスト  
 aaaaaaaaaaaaaaaaaaaaaaaaaa  
 bbbbbbbbbbbbb  
-hh
+hh  
+[日本電子](jec.ac.jp)
